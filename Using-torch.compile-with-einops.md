@@ -7,6 +7,7 @@ from einops._torch_specific import allow_ops_in_compiled_graph  # requires einop
 allow_ops_in_compiled_graph()
 ```
 
+torch>=2.4 would make this call for you.
 
 ### Explanation
 
