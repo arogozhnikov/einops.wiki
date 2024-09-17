@@ -1,6 +1,6 @@
 Pytorch 2.0 introduce `torch.compile`, which 'compiles' python code into graphs.
 
-- if you use einops layers (`Rearrange`, `Reduce`, `Einmix`) - no action needed, they perfectly work with `torch.compile`, `torch.jit.script`, `torch.jit.trace`
+- if you use einops layers (`Rearrange`, `Reduce`, `Einmix`) - no action needed, they perfectly work with `torch.compile`, `torch.jit.script`, and `torch.jit.trace`
 - if you use einops functions (`rearrange`, `reduce`, `repeat`, `einsum`, `pack`, `unpack`), you need to allow ops in graph:
 ```python
 from einops._torch_specific import allow_ops_in_compiled_graph  # requires einops>=0.6.1
